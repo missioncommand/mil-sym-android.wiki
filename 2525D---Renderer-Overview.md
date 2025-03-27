@@ -1,15 +1,13 @@
 Library available here:
-[Maven Central: mil-sym-android](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android)
+[NPMJS: mil-sym-ts](https://www.npmjs.com/package/@armyc2.c5isr.renderer/mil-sym-ts)
 
-[JavaDocs](https://missioncommand.github.io/javadoc/2525D/android/index.html)
+[JavaDocs](https://missioncommand.github.io/javadoc/2525D/typescript/index.html)
 
 1 OVERVIEW
 ==========
 
 1.1 FEATURES
 ------------
-
-The Android version of the Mil-Std Symbology Renderer supports rendering of single & multi point symbology. Single points as a BufferedImage or SVG. Multipoints as GeoJSON or a collection of points and other information that will enable the user to render.
 
 Much of the API is the same between Android, Java and JavaScript. Differences will be noted.
 
