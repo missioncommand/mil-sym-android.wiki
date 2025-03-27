@@ -7,7 +7,8 @@ Revision History
 Initial Document	12/16/2014  
 object  
 
-**Documentation work in progress**
+Library available here:
+[Maven Central: mil-sym-android-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android-renderer)
 
 # 1	OVERVIEW
 
