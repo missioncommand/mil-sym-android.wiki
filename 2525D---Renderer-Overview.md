@@ -1,3 +1,6 @@
+Library availably here:
+[Maven Central: mil-sym-android](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android)
+
 1 OVERVIEW
 ==========
 
