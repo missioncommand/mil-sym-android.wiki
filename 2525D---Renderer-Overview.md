@@ -1,7 +1,7 @@
 Library available here:
-[NPMJS: mil-sym-ts](https://www.npmjs.com/package/@armyc2.c5isr.renderer/mil-sym-ts)
+[Maven Central: mil-sym-android](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android)
 
-[JavaDocs](https://missioncommand.github.io/javadoc/2525D/typescript/index.html)
+[JavaDocs](https://missioncommand.github.io/javadoc/2525D/android/index.html)
 
 1 OVERVIEW
 ==========
