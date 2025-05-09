@@ -1,7 +1,10 @@
 Library available here:  
 [Maven Central: mil-sym-android](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android)
 
-[JavaDocs](https://missioncommand.github.io/javadoc/2525D/android/index.html)
+[JavaDocs](https://missioncommand.github.io/javadoc/2525D/android/index.html)  
+
+For additional topics like adding custom symbols or interpreting GeoJSON or GeoSVG output,  
+see the [java wiki page](https://github.com/missioncommand/mil-sym-java/wiki)
 
 1 OVERVIEW
 ==========
