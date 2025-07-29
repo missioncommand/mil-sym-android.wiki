@@ -17,7 +17,7 @@ The Android version of the Mil-Std Symbology Renderer supports rendering of sing
 
 ## 1.2 System Requirements  
 Min Android API 21.  
-Target Android API 35
+Target Android API 35  
 Release 0.2.0+ updated for AndroidX
 
 # 2	RENDERING   
