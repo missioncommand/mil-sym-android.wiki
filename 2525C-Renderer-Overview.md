@@ -13,10 +13,12 @@ Library available here:
 # 1	OVERVIEW
 
 ## 1.1	FEATURES  
-The Android version of the Mil-Std Symbology Renderer supports rendering of single & multi point symbology.  Single points as BufferedImage.  Multipoints as kml or a collection of points an other information that will allow the user to render.  
+The Android version of the Mil-Std Symbology Renderer supports rendering of single & multi point symbology.  Single points as BufferedImage.  Multipoints as kml or a collection of points and other information that will allow the user to render.  
 
 ## 1.2 System Requirements  
-Targeting Android API 15.  
+Min Android API 21.  
+Target Android API 35
+Release 0.2.0+ updated for AndroidX
 
 # 2	RENDERING   
 
