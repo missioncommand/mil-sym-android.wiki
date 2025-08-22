@@ -92,6 +92,14 @@ KeepUnitRatio If true (defaults true), the symbols will have proper proportions 
 
 ICON=true, will result in a symbol that is stripped of display & text modifiers so that you get just the core symbol. This is useful for use as tree-node icons. If you had all the detail, the symbols would be so small it would be hard for the user to determine what symbol they're looking at.
 
+#### 3.2.2.5 FONTS
+
+Font overrides are now supported.  FontFamily (serif, sans-serif), FontSize and FontStyle (Matching int values from the Font object in Java or TypeFace object in Android; default: Font.BOLD or 1)
+
+#### 3.2.2.6 MODIFIERPLACEMENT (does not apply to Control Measures)
+
+Strict (ModifierPlacement_STRICT) or flexible (ModifierPlacement_FLEXIBLE) placement.  If strict, text modifiers will be spaced out as if all the values were populated.  If flexible, gaps from unpopulated modifiers will be removed and modifiers will collapse vertically towards the center.
+
 ### 3.2.3 GETTING YOUR IMAGE (ImageInfo) (Android and Java)
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the image along with some information about the image.
