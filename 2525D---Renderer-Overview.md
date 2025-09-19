@@ -268,10 +268,13 @@ Example Scale Calculation:
 ```
 double INCHES_PER_METER = 39.3700787;
 double METERS_PER_DEG = 40075017d / 360d; // Earth's circumference in meters / 360 degrees
+double sizeSquare = Math.abs(rightLongitude - leftLongitude);
+if (sizeSquare > 180)
+	sizeSquare = 360 - sizeSquare;
 // physical screen length (in meters) = pixels in screen / pixels per inch / inch per meter
 double screenLength = displayWidth / RendererSettings.getInstance().getDeviceDPI() / INCHES_PER_METER;
 // meters on screen = degrees on screen * meters per degree
-double metersOnScreen = Math.abs(rightLongitude - leftLongitude) * METERS_PER_DEG;
+double metersOnScreen = sizeSquare * METERS_PER_DEG;
 double scale = metersOnScreen / screenLength;
 ```
 
