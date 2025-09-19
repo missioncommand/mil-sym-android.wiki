@@ -302,6 +302,90 @@ Map<String, String> - use like:
 
 format = an enumeration: 3 for GeoSVG, 2 for GeoJSON (recommended), 1 for JSON **(deprecated)**, 0 for KML **(deprecated)**,
 
+### 3.3.2 3D Rendering
+
+Symbols with the draw rule AREA1, AREA10, RECTANGULAR1, CIRCULAR1 and CORRIDOR1 can be rendered as 3D shapes. 3D output is supported in KML and GeoJSON.
+
+WebRenderer.RenderMilStd3dSymbol() renders 3D shapes
+
+WebRenderer.RenderSymbol() returns the output from RenderMilStd3dSymbol() when the following are true:
+
+Altitude mode is not "clampToGround"
+Output format is KML or GeoJSON
+The symbol supports 3D
+An altitude is included (X modifier)
+3D rendering requires at least one value in Modifiers.X_ALTITUDE_DEPTH . If only one value is passed then 0 will be used as the first value
+
+Default line and fill colors are based on the symbol affiliation
+
+3D ACA Circular Example:
+```
+String id = "id";
+String name = "name";
+String description = "description";
+String symbolCode = "10032500002401030000";
+String controlPoints = "8.40185525443334,38.95854638813517";
+String altitudeMode = "absolute";
+double scale = 5869879.2;
+String bbox = "5.76417051405295,34.86552015439102,20.291017309471272,45.188646318100695";
+
+Map<String, String> modifiers = new HashMap<String, String>();
+Map<String, String> attributes = new HashMap<String, String>();
+modifiers.put(Modifiers.AM_DISTANCE, "1500");
+modifiers.put(Modifiers.X_ALTITUDE_DEPTH, "0,500");
+
+String geoJSON = WebRenderer.RenderSymbol(id, name, description, symbolCode, controlPoints, altitudeMode, scale, bbox, modifiers, attributes, WebRenderer.OUTPUT_FORMAT_GEOJSON);
+```
+### 3.3.3 Basic Shape Rendering
+
+There are two methods to render basic shapes. WebRenderer.RenderBasicShapeAsMilStdSymbol() returns a MilStdSymbol object and WebRenderer.RenderBasicShape() returns KML, GeoJSON or SVG depending on the format argument.
+
+There are no symbol codes for basic shapes. Use the constants in BasicShapes class to render a basic shape.  
+
+Circle Basic Shape Example:
+```
+String id = "id";
+String name = "name";
+String description = "description";
+String controlPoints = "8.40185525443334,38.95854638813517";
+String altitudeMode = "absolute";
+double scale = 5869879.2;
+String bbox = "5.76417051405295,34.86552015439102,20.291017309471272,45.188646318100695";
+
+Map<String, String> modifiers = new HashMap<String, String>();
+Map<String, String> attributes = new HashMap<String, String>();
+modifiers.put(Modifiers.AM_DISTANCE, "1500");
+
+String geoJSON = WebRenderer.RenderBasicShape(id, name, description, BasicShapes.CIRCLE, controlPoints, altitudeMode, scale, bbox, modifiers, attributes, WebRenderer.OUTPUT_FORMAT_GEOJSON);
+```
+
+### 3.3.4 3D Basic Shape Rendering
+
+WebRenderer.RenderBasic3DShape() is used for rendering 3D basic shapes.
+
+There are no symbol codes for basic shapes. Use the constants in Basic3DShapes to render a basic 3D shape.
+
+Default line color is black and fill color is white
+
+Cylinder 3D Basic Shape Example:
+```
+String id = "id";
+String name = "name";
+String description = "description";
+String controlPoints = "8.40185525443334,38.95854638813517";
+String altitudeMode = "absolute";
+double scale = 5869879.2;
+String bbox = "5.76417051405295,34.86552015439102,20.291017309471272,45.188646318100695";
+
+Map<String, String> modifiers = new HashMap<String, String>();
+Map<String, String> attributes = new HashMap<String, String>();
+modifiers.put(Modifiers.AM_DISTANCE, "1500");
+modifiers.put(Modifiers.X_ALTITUDE_DEPTH, "0,500");
+
+String geoJSON = WebRenderer.RenderBasic3DShape(id, name, description, Basic3DShapes.CYLINDER, controlPoints, altitudeMode, scale, bbox, modifiers, attributes, WebRenderer.OUTPUT_FORMAT_GEOJSON);
+```
+
+
 4 SYMBOLUTILITIES
 =================
 
