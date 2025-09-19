@@ -262,7 +262,18 @@ altitudeMode = indicates whether the symbol should interpret altitudes as above 
 
 #### 3.3.1.6 SCALE (FOR 3D)
 
-scale = a number corresponding to how many meters one meter of our map represents. A value "50000" would mean 1:50K which means for every meter of our map it represents 50000 meters of real world distance.
+scale = a number corresponding to how many meters one meter of our map represents. A value "50000" would mean 1:50K which means for every meter of our map it represents 50000 meters of real world distance.  
+
+Example Scale Calculation:
+```
+double INCHES_PER_METER = 39.3700787;
+double METERS_PER_DEG = 40075017d / 360d; // Earth's circumference in meters / 360 degrees
+// physical screen length (in meters) = pixels in screen / pixels per inch / inch per meter
+double screenLength = displayWidth / RendererSettings.getInstance().getDeviceDPI() / INCHES_PER_METER;
+// meters on screen = degrees on screen * meters per degree
+double metersOnScreen = Math.abs(rightLongitude - leftLongitude) * METERS_PER_DEG;
+double scale = metersOnScreen / screenLength;
+```
 
 #### 3.3.1.7 PIXELWIDTH & PIXELHEIGHT (FOR 2D)
 
