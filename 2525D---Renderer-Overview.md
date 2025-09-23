@@ -433,28 +433,6 @@ This MSInfo object provides information such as:
 *   Max Point Count
 *   Modifiers (An ArrayList of the modifier constant ID that the symbol has)
 
-6 Accessing data from the Symbol Picker
-=======================================
-
-6.1 Android
------------
-
-Pressing the **PICK ‘<symbol name>’** button in the Symbol Picker creates an android.content.Intent object, then the SymbolPickerActivity is closed and the Intent is propagated back to the launching application via onActivityResult(). The Intent contains three kinds of data about the symbol to be rendered, which are mapped in key–value pairs:
-
-Class containing the key constants: `armyc2.c5isr.renderer.symbolpicker.SymbolPickerActivity`
-
-#### Key: `selectedSymbolIdKey`
-
-The 30-digit Symbol ID Code as a String.
-
-#### Key: `modifiersKey`
-
-The symbol modifiers as a HashMap<String, String>. The modifier keys are constant Strings specified in `armyc2.c5isr.renderer.utilities.Modifiers`.
-
-#### Key: `attributesKey`
-
-The symbol attributes as a HashMap<String, String>. The attribute keys are constant Strings specified in `armyc2.c5isr.renderer.utilities.MilStdAttributes`.  
-
 6 SectorModUtils
 ==========
 The SectorModUtils object will provide information about sector modifiers
@@ -481,3 +459,25 @@ symbolSet - like SymbolID.SymbolSet_Air; use 0 for Common Modifiers as they are 
 location - 1 for top, 2 for bottom  
 code - like "01" or "100"  
 Returns the name of the sector modifier  
+
+7 Accessing data from the Symbol Picker
+=======================================
+
+7.1 Android
+-----------
+
+Pressing the **PICK ‘<symbol name>’** button in the Symbol Picker creates an android.content.Intent object, then the SymbolPickerActivity is closed and the Intent is propagated back to the launching application via onActivityResult(). The Intent contains three kinds of data about the symbol to be rendered, which are mapped in key–value pairs:
+
+Class containing the key constants: `armyc2.c5isr.renderer.symbolpicker.SymbolPickerActivity`
+
+#### Key: `selectedSymbolIdKey`
+
+The 30-digit Symbol ID Code as a String.
+
+#### Key: `modifiersKey`
+
+The symbol modifiers as a HashMap<String, String>. The modifier keys are constant Strings specified in `armyc2.c5isr.renderer.utilities.Modifiers`.
+
+#### Key: `attributesKey`
+
+The symbol attributes as a HashMap<String, String>. The attribute keys are constant Strings specified in `armyc2.c5isr.renderer.utilities.MilStdAttributes`.  
