@@ -9,8 +9,7 @@ object
 
 Library available here:
 [Maven Central: mil-sym-android-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android-renderer)  
-and
-[mil-sym-android-renderer-0.2.2.aar](https://missioncommand.github.io/oldReleases/mil-sym-android-renderer-0.2.2.aar)
+
 
 # 1	OVERVIEW
 
