@@ -129,7 +129,7 @@ Returns a rectangle object that represents the size of the entire image. (Androi
 
 Returns an ImageInfo object where space is added as necessary to make the image a square so that it will fit nicely in a tree node or for any other situation where consistent image size is important. So if you draw a friendly ground unit and the resultant image is 16x10, this function will return a version that is 16x16.
 
-### 3.2.4 GETTING YOUR IMAGE (SVGSymbolInfo) (Java and JavaScript)
+### 3.2.4 GETTING YOUR IMAGE (SVGSymbolInfo) 
 
 Looking back at the call to render, you’ll see you get an object back. This object contains the SVG string along with some information about the image.
 
