@@ -10,11 +10,11 @@ object
 Library available here:
 [Maven Central: mil-sym-android-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android-renderer)  
 
-NEW 0.2.5 release (3/24/26:
-Updates to how font files are loaded:
--Uses AndroidX calls to load fonts
--No longer requires the use of a cache directory
---left cacheDir parameter in to not break the api
+NEW 0.2.5 release (3/24/26:  
+Updates to how font files are loaded:  
+-Uses AndroidX calls to load fonts  
+-No longer requires the use of a cache directory  
+--left cacheDir parameter in to not break the api  
 
 
 # 1	OVERVIEW
