@@ -12,7 +12,7 @@ Library available here:
 
 NEW 0.2.5 release (3/24/26):  
 Updates to how renderer font files are loaded:  
--Uses AndroidX calls to load fonts  
+-Now uses AndroidX calls to load fonts  
 -No longer requires the use of a cache directory  
 --left cacheDir parameter in to not break the api  
 
