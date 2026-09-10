@@ -1,3 +1,6 @@
+Library available here:
+[Maven Central: mil-sym-android-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android-renderer)  
+
 **MIL SYMBOLOGY ANDROID RENDERER**
 
 [JavaDocs](https://missioncommand.github.io/javadoc/2525C/android/index.html)
@@ -8,8 +11,6 @@ Revision History
 Initial Document	12/16/2014  
 object  
 
-Library available here:
-[Maven Central: mil-sym-android-renderer](https://central.sonatype.com/artifact/io.github.missioncommand/mil-sym-android-renderer)  
 
 NEW 0.2.5 release (3/24/26):  
 Updates to how renderer font files are loaded:  
